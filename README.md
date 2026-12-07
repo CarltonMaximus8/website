@@ -1,5 +1,5 @@
 # Ex.07 Restaurant Website
-# Date:27/12/25
+# Date:
 # AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
 
